@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter Minutos para Horas e Minutos</title>
+
+    <script>
+        var minutos = prompt("Digite o tempo em minutos:");
+        var horas = (minutos - (minutos % 60)) / 60;
+        var resto = minutos % 60;
+        alert(minutos + " minutos é igual a " + horas + " horas e " + resto + " minutos.");
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
